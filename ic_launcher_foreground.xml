@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Roof and Building -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,26 L26,48 L32,48 L32,78 L48,78 L48,60 L60,60 L60,78 L76,78 L76,48 L82,48 Z" />
+    <!-- Chimney / Accent -->
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M66,32 L74,32 L74,42 L66,36 Z" />
+    <!-- Window with rupee symbol hint -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,42 H60 V52 H48 Z" />
+    <!-- Key and Coin Badge -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M70,64 A12,12 0 1,0 94,64 A12,12 0 1,0 70,64 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,58 H86 M78,61 H86 M78,58 L83,67 M82,64 H85 M82,70 L82,67"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF" />
+</vector>
